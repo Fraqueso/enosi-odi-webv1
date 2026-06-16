@@ -90,7 +90,11 @@ Three deliberate style kits, isolated so each archetype reads as intentional:
 
 - **Garish kit** (`garish` styles): the scammy parody. Loud, wrong, on purpose. Powers the hero, the ugly side of the Vs cards, and the Hall of Shame.
 - **Corporate kit** (`corporate` styles): sterile B2B AI SaaS. Soft blue/purple gradient, generic sans, blurred trust logos. Powers the Jargon Wall only.
-- **Payoff kit** (`payoff` styles): polished modern agency. Black base, film-grain DNA from the original EnosiOdi site as the bridge, generous space, one accent, confident type scale. Powers the Snap landing, CTA strips, the offer, and the footer.
+- **Payoff kit** (`payoff` styles): polished modern agency. Black base, film-grain DNA from the original EnosiOdi site as the bridge, generous space, confident type scale. Powers the Snap landing, CTA strips, the offer, and the footer.
+
+**Accent — periwinkle duotone:** a baby-blue / periwinkle accent appears as a halftone, grain, and duotone texture (not flat fills) splashed across the clean half: behind the Snap landing line, on the offer panel, in the footer. Think grainy duotone images and halftone-dotted accent shapes on black, intentional and crafted.
+
+**Critical separation from the corporate kit:** the Jargon Wall's blue/purple is a flat, soulless gradient that signals bad. The payoff periwinkle is gritty, textured, halftone/duotone, and signals craft. They must never look alike. Corporate blue = smooth and lifeless. EnosiOdi periwinkle = grainy and deliberate. This difference is part of the argument.
 
 The film-grain black from the current site is retained as the connective tissue into the clean half so the payoff still reads as EnosiOdi.
 
