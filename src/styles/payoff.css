@@ -44,3 +44,7 @@
 @media (hover: none) {
   .yikes-link .yikes-rest::after { content: ' \2192 Book a call'; font-family: inherit; color: var(--ink); }
 }
+
+/* Snap: stack the two layers in one grid cell so they cross-dissolve in place
+   (the section is display:grid; place-items:center). */
+.snap-ugly, .snap-clean { grid-area: 1 / 1; }
