@@ -4,24 +4,24 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 gsap.registerPlugin(ScrollTrigger);
 
+// The cut: after the chaos of Act 1, this lands as a quiet, contained
+// full-screen reveal. No pinning, no scroll void. Just a calm fade-up.
 export function useSnapTimeline(scopeRef, reduced) {
   useGSAP(() => {
-    if (reduced) {
-      // Hard cut: clean layer visible, ugly layer hidden, no pinning.
-      gsap.set('.snap-ugly', { autoAlpha: 0 });
-      gsap.set('.snap-clean', { autoAlpha: 1 });
-      return;
-    }
-    const tl = gsap.timeline({
-      scrollTrigger: {
-        trigger: scopeRef.current,
-        start: 'top top',
-        end: '+=120%',
-        scrub: true,
-        pin: true,
-      },
+    if (reduced) return; // reduced motion: line is visible by default
+    // Transform-only reveals: content is NEVER hidden (no opacity:0), so the
+    // line can never get stuck invisible if a trigger does not fire.
+    gsap.from('.snap-ugly', {
+      y: 14,
+      duration: 0.7,
+      scrollTrigger: { trigger: scopeRef.current, start: 'top 72%' },
     });
-    tl.to('.snap-ugly', { autoAlpha: 0, filter: 'blur(20px)', scale: 1.1, duration: 1 })
-      .fromTo('.snap-clean', { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 1 }, '<0.2');
+    gsap.from('.snap-clean', {
+      y: 44,
+      scale: 0.965,
+      duration: 1.1,
+      ease: 'power3.out',
+      scrollTrigger: { trigger: scopeRef.current, start: 'top 62%' },
+    });
   }, { scope: scopeRef, dependencies: [reduced] });
 }

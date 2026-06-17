@@ -7,10 +7,9 @@ export default function Snap() {
   const reduced = usePrefersReducedMotion();
   useSnapTimeline(scope, reduced);
   return (
-    <section ref={scope} className="payoff" aria-label="The reveal" style={{ minHeight: '100vh', display: 'grid', placeItems: 'center' }}>
-      <div className="snap-ugly" aria-hidden="true">BOOK YOUR CALL NOW!!!</div>
+    <section ref={scope} className="snapcut" aria-label="The reveal">
+      <p className="snap-ugly">Their funnel screams.</p>
       <div className="snap-clean">
-        <p className="payoff-kicker">Yours yells</p>
         <h2 className="payoff-h2">Mine don't.</h2>
       </div>
     </section>

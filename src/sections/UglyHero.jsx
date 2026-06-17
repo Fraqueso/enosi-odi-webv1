@@ -6,8 +6,11 @@ export default function UglyHero() {
       <div className="specimen-frame">
         <span className="frame-label">Be honest</span>
         <h1 className="frame-h1">Does your funnel look like this?</h1>
-        <p className="frame-sub">You have seen this one. You might have built this one. Keep scrolling.</p>
+        <p className="frame-sub">You have seen this one. You might have built this one.</p>
+        <p className="frame-cue">scroll down &#8595;</p>
       </div>
+
+      <div className="exhibit-label">Exhibit A: a funnel we did not make</div>
 
       <div className="dfy-topbar">
         <span className="t">Book Your FREE Demo Call To Have Us Run Your Funnels</span>
