@@ -196,3 +196,37 @@
 
 /* Snap: stack the two layers in one grid cell so they cross-dissolve in place. */
 .snap-ugly, .snap-clean { grid-area: 1 / 1; }
+
+/* Roast: clean redline annotations critiquing the funnel above */
+.roast {
+  position: relative;
+  background:
+    radial-gradient(110% 70% at 50% -10%, rgba(120, 130, 230, 0.08), transparent 60%),
+    var(--ink);
+  color: var(--text);
+  font-family: var(--font-body);
+  padding: clamp(3.5rem, 8vw, 6rem) clamp(1.25rem, 5vw, 2.5rem);
+  text-align: center;
+  border-top: 1px solid var(--line);
+}
+.roast-notes { max-width: 640px; margin: 2.25rem auto 0; display: grid; gap: 0.9rem; }
+.roast-note {
+  position: relative;
+  margin: 0;
+  padding: 0.95rem 1.2rem 0.95rem 2.7rem;
+  background: linear-gradient(180deg, var(--ink-3), var(--ink-2));
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--peri);
+  border-radius: 10px;
+  color: #cfd1e2;
+  text-align: left;
+  line-height: 1.5;
+}
+.roast-note::before {
+  content: '\2715';
+  position: absolute;
+  left: 1rem;
+  top: 0.95rem;
+  color: #ff6b6b;
+  font-weight: 800;
+}
