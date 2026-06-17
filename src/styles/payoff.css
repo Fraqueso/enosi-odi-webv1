@@ -30,3 +30,17 @@
 .vs-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
 @media (max-width: 640px) { .vs-row { grid-template-columns: 1fr; } }
 .sin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; max-width: 1000px; margin: 2rem auto; }
+.yikes-link {
+  display: inline-block; position: relative; text-decoration: none;
+  border-radius: 999px; padding: 1rem 2.4rem; font-weight: 700; font-size: 1.2rem;
+  color: var(--ink); background: var(--peri);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.yikes-link .yikes-rest { font-family: 'Comic Sans MS', cursive; color: #b30000; }
+.yikes-link .yikes-hover { display: none; }
+.yikes-link:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(154,166,255,0.45); }
+.yikes-link:hover .yikes-rest { display: none; }
+.yikes-link:hover .yikes-hover { display: inline; }
+@media (hover: none) {
+  .yikes-link .yikes-rest::after { content: ' \2192 Book a call'; font-family: inherit; color: var(--ink); }
+}
