@@ -8,7 +8,7 @@ export const SINS = [
   {
     id: 'exit-intent',
     title: 'The Exit-Intent Beg',
-    plaque: 'Wait! Before you go, here is 10% off the thing you already decided not to buy.',
+    plaque: "Wait! Before you go, here's 10% off the thing you already decided not to buy.",
   },
   {
     id: 'stock-handshake',
@@ -28,6 +28,6 @@ export const SINS = [
   {
     id: 'mega-form',
     title: 'The 47-Field Form',
-    plaque: 'Name, email, phone, company, blood type, and your mother maiden funnel.',
+    plaque: "Name, email, phone, company, blood type, and your mother's maiden funnel.",
   },
 ];

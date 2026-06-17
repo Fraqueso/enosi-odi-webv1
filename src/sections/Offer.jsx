@@ -12,7 +12,7 @@ export default function Offer() {
       <p className="payoff-kicker">No Comic Sans involved</p>
       <h2 className="payoff-h1">I'll fix your ugly funnel.</h2>
       <p className="payoff-lead">
-        You sell something good. Your funnel makes it look like a scam. Let us fix that.
+        You sell something good. Your funnel makes it look like a scam. Let's fix that.
       </p>
       <ul style={{ listStyle: 'none', padding: 0, maxWidth: '46ch', margin: '1.5rem auto', textAlign: 'left' }}>
         {BULLETS.map((b, i) => (

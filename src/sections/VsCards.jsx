@@ -1,5 +1,5 @@
 const ROWS = [
-  { label: 'Typography', ugly: 'Five mismatched fonts and Comic Sans walk into a header.', mine: 'One clean type scale. That is the whole trick.' },
+  { label: 'Typography', ugly: 'Five mismatched fonts and Comic Sans walk into a header.', mine: "One clean type scale. That's the whole trick." },
   { label: 'Social proof', ugly: 'Fourteen testimonials. Zero faces. Zero last names.', mine: 'Real people, real names, real results you can check.' },
   { label: 'Call to action', ugly: 'BUY NOW screamed six times in three colors.', mine: 'One confident ask, in plain language.' },
 ];
