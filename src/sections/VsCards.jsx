@@ -7,24 +7,28 @@ const ROWS = [
 export default function VsCards() {
   return (
     <section className="payoff" aria-label="Ugly versus mine">
-      <p className="payoff-kicker">Same job, done right</p>
-      <div className="vs-grid">
-        {ROWS.map((r) => (
-          <div className="vs-row" data-testid="vs-row" key={r.label}>
-            <div className="payoff-card" style={{ borderColor: '#b30000' }}>
-              <strong>{r.label}</strong>
-              <p style={{ color: '#ff9b9b' }}>✕ {r.ugly}</p>
+      <div className="payoff-inner">
+        <p className="payoff-kicker">Same job, done right</p>
+        <h2 className="payoff-h2">Three crimes, three <span className="payoff-accent">fixes</span>.</h2>
+        <div className="vs-grid">
+          {ROWS.map((r) => (
+            <div className="vs-row" data-testid="vs-row" key={r.label}>
+              <div className="payoff-card vs-ugly">
+                <strong>{r.label}</strong>
+                <p><span className="vs-mark">✕</span>{r.ugly}</p>
+              </div>
+              <div className="payoff-card vs-mine">
+                <strong>{r.label}</strong>
+                <p><span className="vs-mark">✓</span>{r.mine}</p>
+              </div>
             </div>
-            <div className="payoff-card">
-              <strong className="payoff-accent">{r.label}</strong>
-              <p style={{ color: '#cfd3ff' }}>✓ {r.mine}</p>
-            </div>
-          </div>
-        ))}
+          ))}
+        </div>
+        <p className="payoff-lead" style={{ fontWeight: 600, color: 'var(--text)' }}>
+          Hey... my funnel actually looks like this.
+        </p>
+        <a className="payoff-cta" href="#offer">See how I'd fix yours</a>
       </div>
-      <p className="payoff-lead" style={{ fontWeight: 600 }}>
-        Hey... my funnel actually looks like this.
-      </p>
     </section>
   );
 }

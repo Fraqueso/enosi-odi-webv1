@@ -10,7 +10,7 @@ export default function Snap() {
     <section ref={scope} className="payoff" aria-label="The reveal" style={{ minHeight: '100vh', display: 'grid', placeItems: 'center' }}>
       <div className="snap-ugly garish-headline" aria-hidden="true">BUY NOW!!!</div>
       <div className="snap-clean">
-        <p className="payoff-kicker">Yours</p>
+        <p className="payoff-kicker">Yours yells</p>
         <h2 className="payoff-h2">Mine don't.</h2>
       </div>
     </section>

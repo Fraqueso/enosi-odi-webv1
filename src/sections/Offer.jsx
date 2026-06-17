@@ -9,19 +9,25 @@ const BULLETS = [
 export default function Offer() {
   return (
     <section id="offer" className="payoff payoff-duotone" aria-label="The offer">
-      <p className="payoff-kicker">No Comic Sans involved</p>
-      <h2 className="payoff-h1">I'll fix your ugly funnel.</h2>
-      <p className="payoff-lead">
-        You sell something good. Your funnel makes it look like a scam. Let's fix that.
-      </p>
-      <ul style={{ listStyle: 'none', padding: 0, maxWidth: '46ch', margin: '1.5rem auto', textAlign: 'left' }}>
-        {BULLETS.map((b, i) => (
-          <li data-testid="offer-bullet" key={i} style={{ margin: '0.75rem 0', color: '#dcdce6' }}>
-            <span className="payoff-accent">→</span> {b}
-          </li>
-        ))}
-      </ul>
-      <BookCallButton className="payoff-cta">Book a call</BookCallButton>
+      <div className="payoff-inner">
+        <p className="payoff-kicker">No Comic Sans involved</p>
+        <h2 className="payoff-h1">I'll fix your <span className="payoff-accent">ugly funnel.</span></h2>
+        <p className="payoff-lead">
+          You sell something good. Your funnel makes it look like a scam. Let's fix that.
+        </p>
+        <ul className="offer-list">
+          {BULLETS.map((b, i) => (
+            <li data-testid="offer-bullet" key={i} className="offer-bullet">
+              <span className="offer-tick">→</span>
+              <span>{b}</span>
+            </li>
+          ))}
+        </ul>
+        <BookCallButton className="payoff-cta">Book a call</BookCallButton>
+        <p className="payoff-note">
+          <b>No retainer trap.</b> One call, one honest read on your funnel. If it is already good, I will say so and we are done.
+        </p>
+      </div>
     </section>
   );
 }
