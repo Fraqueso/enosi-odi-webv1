@@ -1,5 +1,5 @@
 /* ============================================================
-   PAYOFF KIT — premium dark-editorial. Black canvas, Fraunces
+   PAYOFF KIT - premium dark-editorial. Black canvas, Fraunces
    display, periwinkle as a bold atmospheric accent. This is the
    "mine is better" half: it must feel designed, not generic.
    ============================================================ */
@@ -196,6 +196,11 @@
 
 /* Snap: stack the two layers in one grid cell so they cross-dissolve in place. */
 .snap-ugly, .snap-clean { grid-area: 1 / 1; }
+.snap-ugly {
+  font-family: 'Montserrat', 'Inter', sans-serif; font-weight: 900; text-transform: uppercase;
+  font-size: clamp(1.8rem, 7vw, 3.6rem); color: #fff; letter-spacing: -0.01em;
+  text-shadow: 0 0 28px rgba(225, 20, 20, 0.65);
+}
 
 /* Roast: clean redline annotations critiquing the funnel above */
 .roast {

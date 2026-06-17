@@ -6,9 +6,9 @@ test('renders the thesis headline', () => {
   expect(screen.getByRole('heading', { name: /does your funnel look like this\?/i })).toBeInTheDocument();
 });
 
-test('renders garish junk: buy button, countdown, badges', () => {
+test('renders funnel junk: call CTA, countdown, logo bar', () => {
   render(<UglyHero />);
-  expect(screen.getByText(/buy now/i)).toBeInTheDocument();
+  expect(screen.getAllByText(/book your call/i).length).toBeGreaterThan(0);
   expect(screen.getByRole('timer')).toBeInTheDocument();
   expect(screen.getByText(/as seen on/i)).toBeInTheDocument();
 });

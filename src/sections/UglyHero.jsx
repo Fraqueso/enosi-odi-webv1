@@ -1,5 +1,4 @@
 import FakeCountdown from '../components/FakeCountdown';
-import FakeSalesPopup from '../components/FakeSalesPopup';
 
 export default function UglyHero() {
   return (
@@ -7,27 +6,61 @@ export default function UglyHero() {
       <div className="specimen-frame">
         <span className="frame-label">Be honest</span>
         <h1 className="frame-h1">Does your funnel look like this?</h1>
-        <p className="frame-sub">Keep scrolling. You have seen this exact page a hundred times. It might be yours.</p>
+        <p className="frame-sub">You have seen this one. You might have built this one. Keep scrolling.</p>
       </div>
 
-      <div className="guru-bar">🔥 Limited time: enrollment closes tonight at midnight 🔥</div>
-
-      <p className="guru-eyebrow">Attention: 6 and 7 figure entrepreneurs</p>
-      <h2 className="garish-headline">Turn your expertise into a <span className="hl">$100K / month</span> machine</h2>
-      <p className="guru-sub">The exact 3 step system my students use to scale past seven figures without ads, funnels, or working more than 4 hours a week. 🚀</p>
-
-      <div className="guru-video"><span>VSL 47:13 · your video will autoplay (and unmute itself)</span></div>
-
-      <div className="hero-row">
-        <span className="garish-starburst">SAVE 90% TODAY</span>
-        <FakeSalesPopup />
+      <div className="dfy-topbar">
+        <span className="t">Book Your FREE Demo Call To Have Us Run Your Funnels</span>
+        <span className="dfy-callbtn">Book Your Call Now<small>DONE FOR YOU ADS + FUNNELS</small></span>
       </div>
+      <div className="dfy-yellowbar">
+        Have Questions About This Exciting Offer? Call Us Now: <span className="dfy-phone">(602) 555-0142</span>
+      </div>
+      <div className="dfy-guaranteebar">🏆 Funnels That Convert Or You DO NOT Pay</div>
 
-      <p className="guru-eyebrow">⏰ This price disappears in</p>
-      <div><FakeCountdown start={299} /></div>
+      <div className="dfy-stage">
+        <div className="dfy-card">
+          <div className="dfy-copy">
+            <h2 className="garish-headline">Get A <span className="hl">9-Figure</span> Leading Funnel Agency</h2>
+            <p className="dfy-body">
+              Running your funnels, <span className="hl">scaling you</span> profitably and consistently
+              <span className="hl"> month after month</span>, and hitting that <span className="hl">6/7 figure mark!</span>
+            </p>
+            <p className="dfy-body">
+              We also write and create your <span className="hl">ads, funnels, landing pages, emails,</span>
+              and edit your <span className="hl">video ads</span> to push out world-class funnels that convert.
+            </p>
+            <p className="guru-eyebrow">⏰ This demo slot expires in</p>
+            <FakeCountdown start={299} />
+          </div>
 
-      <div className="hero-cta-wrap">
-        <button className="garish-buy" type="button">Yes, I want in. BUY NOW 🚀</button>
+          <div className="dfy-media">
+            <div className="dfy-guru"><span>🫵</span>founder.jpg<br />(pointing at his own revenue)</div>
+            <div className="dfy-dash dfy-dash-a">
+              <div className="lbl">Total sales</div>
+              <div className="big">$105.1k</div>
+              <div className="sub">▲ 13 orders today</div>
+              <div className="dfy-bars"><i /><i /><i /><i /><i /><i /><i /></div>
+            </div>
+            <div className="dfy-dash dfy-dash-b">
+              <div className="lbl">Pipeline value</div>
+              <div className="big">$6,667,050</div>
+              <div className="sub">▲ 159.29%</div>
+            </div>
+            <div className="dfy-dash dfy-dash-c">
+              <div className="lbl">Total sales over time</div>
+              <div className="big">$497,502.66</div>
+              <div className="sub">▲ 5,871 orders</div>
+              <div className="dfy-bars"><i /><i /><i /><i /><i /><i /><i /></div>
+            </div>
+          </div>
+        </div>
+
+        <div className="dfy-cta-wrap">
+          <button className="garish-buy" type="button">
+            Book Your Call Now<small>DONE FOR YOU FUNNELS [ ROI OR DO NOT PAY ]</small>
+          </button>
+        </div>
       </div>
 
       <div className="guru-logos">
@@ -38,31 +71,9 @@ export default function UglyHero() {
         <span className="guru-logo">INC</span>
       </div>
 
-      <p className="garish-review">"This changed my life and my income. I made my whole investment back in 9 days." J*** D***, verified buyer</p>
-      <p className="garish-review">"Best decision I ever made. I would give it 10 stars if I could." Anonymous, somewhere</p>
-
-      <div className="guru-stack">
-        <div className="row"><span>The Core Program</span><span className="v">$4,997</span></div>
-        <div className="row"><span>Bonus: my secret swipe file</span><span className="v">$2,000</span></div>
-        <div className="row"><span>Bonus: 47 plug-and-play templates</span><span className="v">$1,500</span></div>
-        <div className="row"><span>Bonus: the private inner-circle community</span><span className="v">$1,500</span></div>
-        <div className="total">
-          <span className="was">Total value: $9,997</span>
-          <span className="now">Today: $497</span>
-        </div>
-      </div>
-
-      <div className="hero-badges">
-        <span className="garish-badge">🔒 100% secure checkout</span>
-        <span className="garish-badge">✅ 30 day guarantee</span>
-        <span className="garish-badge">💯 not a scam</span>
-      </div>
-
       <div className="garish-marquee">
-        <span>⭐ 14,000+ students ⭐ as featured in forbes (we wish) ⭐ only 3 spots left ⭐ $9,997 value yours free ⭐ act now before it is gone ⭐ </span>
+        <span>⭐ $100M+ generated ⭐ 53 brands scaled to 7 and 8 figures ⭐ ROI or you do not pay ⭐ only 3 slots left this week ⭐ as featured in forbes (we wish) ⭐ </span>
       </div>
-
-      <p className="hero-fineprint">You are visitor #0000147 · 3 people are looking at this right now</p>
     </section>
   );
 }

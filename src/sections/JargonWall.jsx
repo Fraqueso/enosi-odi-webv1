@@ -1,19 +1,17 @@
 import { usePrefersReducedMotion } from '../animations/usePrefersReducedMotion';
-import { JARGON_BLOCK, TRUST_LOGO_COUNT } from '../data/jargon';
+import { JARGON_BLOCK, BRAG_POINTS } from '../data/jargon';
 
 export default function JargonWall() {
   const reduced = usePrefersReducedMotion();
   return (
-    <section className="corp" aria-label="What a generic B2B AI SaaS company does">
-      <p className="corp-eyebrow">Synrgy.ai</p>
-      <h2 style={{ fontSize: 'clamp(1.5rem,4vw,2.5rem)', margin: '0.5rem 0' }}>
-        The AI-native growth platform for modern teams
-      </h2>
-      <div className="corp-trust" aria-hidden="true">
-        {Array.from({ length: TRUST_LOGO_COUNT }).map((_, i) => (
-          <span className="corp-logo" key={i} />
+    <section className="corp" aria-label="An endless wall of credibility">
+      <p className="corp-eyebrow">Why you can trust us</p>
+      <h2 className="corp-h2">Here is everything it takes (allegedly)</h2>
+      <ol className="corp-points">
+        {BRAG_POINTS.map((p, i) => (
+          <li key={i}><span className="corp-num">{i + 1}.</span> {p}</li>
         ))}
-      </div>
+      </ol>
       <div className={`corp-wall${reduced ? ' is-paused' : ''}`}>
         <div className="corp-track">
           <p data-testid="jargon-copy">{JARGON_BLOCK}</p>

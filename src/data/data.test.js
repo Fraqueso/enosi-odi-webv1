@@ -1,6 +1,6 @@
 import { BOOKING_URL } from './constants';
 import { SINS } from './sins';
-import { JARGON_BLOCK, TRUST_LOGO_COUNT } from './jargon';
+import { JARGON_BLOCK, BRAG_POINTS } from './jargon';
 
 test('booking url is the live cal.com link', () => {
   expect(BOOKING_URL).toBe('https://cal.com/connor-enosi/funnel-strategy');
@@ -20,9 +20,13 @@ test('sin ids are unique', () => {
   expect(new Set(ids).size).toBe(ids.length);
 });
 
-test('jargon block is long buzzword soup with no em-dashes', () => {
+test('jargon block is a long credibility wall with no em-dashes', () => {
   expect(JARGON_BLOCK.length).toBeGreaterThan(300);
-  expect(JARGON_BLOCK).toMatch(/synergistic|omnichannel|flywheel/i);
+  expect(JARGON_BLOCK).toMatch(/generating|scaling|figures/i);
   expect(JARGON_BLOCK).not.toContain('—');
-  expect(TRUST_LOGO_COUNT).toBeGreaterThanOrEqual(5);
+});
+
+test('brag points has at least 4 numbered value items', () => {
+  expect(BRAG_POINTS.length).toBeGreaterThanOrEqual(4);
+  BRAG_POINTS.forEach((p) => expect(p.length).toBeGreaterThan(0));
 });
