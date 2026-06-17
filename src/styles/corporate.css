@@ -1,0 +1,30 @@
+/* The soulless B2B AI SaaS kit. Flat, lifeless, on purpose. Powers the Jargon Wall. */
+.corp {
+  background: linear-gradient(160deg, #eef1ff 0%, #e7e0ff 100%);
+  color: #2b2f48;
+  font-family: 'Inter', system-ui, sans-serif;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+.corp-eyebrow { letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.75rem; color: #6b78d6; }
+.corp-trust { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin: 1.5rem 0; }
+.corp-logo {
+  width: 96px; height: 32px; border-radius: 6px;
+  background: #c7ccea; filter: blur(1px); opacity: 0.7;
+}
+.corp-wall {
+  position: relative;
+  height: clamp(60vh, 70vh, 700px);
+  max-width: 760px;
+  margin: 0 auto;
+  overflow: hidden;
+  text-align: left;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent);
+          mask-image: linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent);
+}
+.corp-track { animation: corp-scroll 45s linear infinite; }
+.corp-track p { font-size: 1.15rem; line-height: 1.9; color: #3a3f63; margin: 0 0 1.5rem; }
+@keyframes corp-scroll { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+.corp-wall.is-paused .corp-track { animation-play-state: paused; }
+.corp-caption { margin-top: 1rem; font-size: 0.9rem; color: #8a8fb0; font-style: italic; }
+@media (prefers-reduced-motion: reduce) { .corp-track { animation: none; } }

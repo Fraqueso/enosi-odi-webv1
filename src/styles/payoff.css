@@ -1,0 +1,32 @@
+/* Polished modern agency kit. Black base, periwinkle duotone craft. Powers the clean half. */
+.payoff { background: var(--ink); color: #fff; padding: 5rem 1.25rem; text-align: center; }
+.payoff-kicker { letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.8rem; color: var(--peri); }
+.payoff-h1 { font-size: clamp(2.4rem, 7vw, 5rem); font-weight: 700; line-height: 1.05; margin: 0.5rem 0; }
+.payoff-h2 { font-size: clamp(1.6rem, 5vw, 3rem); font-weight: 700; margin: 0.5rem 0; }
+.payoff-lead { font-size: clamp(1.05rem, 2.4vw, 1.4rem); color: #c9cad6; max-width: 40ch; margin: 1rem auto; }
+.payoff-accent { color: var(--peri); }
+/* Periwinkle duotone / halftone splash. Grainy and deliberate, never a flat corporate fill. */
+.payoff-duotone {
+  position: relative;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(154,166,255,0.5) 1px, transparent 1.6px) 0 0 / 6px 6px,
+    linear-gradient(120deg, rgba(107,120,214,0.25), transparent 60%);
+  mix-blend-mode: screen;
+}
+.payoff-cta {
+  display: inline-block; margin-top: 1.5rem;
+  font: inherit; font-weight: 600; font-size: 1.05rem;
+  color: var(--ink); background: var(--peri);
+  border: none; border-radius: 999px; padding: 0.9rem 2.2rem;
+  cursor: pointer; text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.payoff-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(154,166,255,0.4); }
+.payoff-cta[aria-busy='true'] { opacity: 0.7; cursor: progress; }
+.payoff-card {
+  background: #0d0d12; border: 1px solid #1c1c26; border-radius: 16px; padding: 1.5rem;
+}
+.vs-grid { display: grid; gap: 1.5rem; max-width: 1000px; margin: 2rem auto; }
+.vs-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
+@media (max-width: 640px) { .vs-row { grid-template-columns: 1fr; } }
+.sin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; max-width: 1000px; margin: 2rem auto; }
