@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pick a time for your strategy call | Enosi Odi</title>
+  <meta name="description" content="Book your 30-minute strategy call with Connor.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="Pick a time for your strategy call | Enosi Odi">
+  <meta property="og:description" content="Book your 30-minute strategy call with Connor.">
+  <meta property="og:site_name" content="Enosi Odi">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/funnel.css">
+</head>
+<body class="page" data-funnel-page="booking">
+  <main class="band ink solo grain glow" id="main">
+    <div class="wrap">
+      <div class="f-logo"><a href="index.html" aria-label="Enosi Odi"><img src="assets/favicon.svg" alt="Enosi Odi logo" width="24" height="24"><span class="word">Enosi Odi</span></a></div>
+      <div class="solo-head">
+        <div class="progress hero-in" role="progressbar" aria-valuemin="1" aria-valuemax="3" aria-valuenow="2" aria-label="Step 2 of 3"><i class="on"></i><i class="on"></i><i></i><span>Step 2 of 3</span></div>
+        <h1 class="f-h1 hero-in" style="animation-delay:.08s">You're a fit. <span class="acc-w">Pick a time.</span></h1>
+        <p class="f-sub hero-in" style="animation-delay:.16s"><span id="hi-name"></span>Thirty minutes on Zoom with Connor. Choose the slot you'll actually be free&nbsp;for.</p>
+      </div>
+      <div class="solo-body hero-in" style="animation-delay:.24s">
+        <div class="cal-card">
+          <div class="cal-slot" id="cal-slot" data-calendar="strategy-call">
+            <div class="cal-ph" id="cal-ph">
+              <span class="slot">GHL calendar embed slot &middot; strategyCallEmbed</span>
+              <span class="t">Strategy call calendar loads here</span>
+              <p>Paste the GHL Strategy Call widget URL into strategyCallEmbed in assets/links.js and the live calendar replaces this panel. Its redirect should point to /booked.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="cal-fallback">Calendar not loading? <a id="cal-direct" href="mailto:support@enosiodi.com?subject=Strategy%20call%20booking">Open the booking page</a> instead.</p>
+      <div class="reassure"><span>30 minutes</span><span>Zoom link in your inbox</span><span>Reschedule any time</span></div>
+    </div>
+  </main>
+  <footer class="f-foot">
+    <div class="wrap">
+      <div class="f-logo"><a href="index.html" aria-label="Enosi Odi"><img src="assets/favicon.svg" alt="Enosi Odi logo" width="24" height="24"><span class="word">Enosi Odi</span></a></div>
+      <ul class="legal">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="refunds.html">Refund Policy</a></li>
+        <li><a href="license.html">Snapshot License</a></li>
+      </ul>
+      <p>Enosi Odi is not affiliated with or endorsed by HighLevel. GoHighLevel is a trademark of its owner. Results depend on your client's offer, traffic and sales process, and nothing on this site is a promise of income.</p>
+      <p>&copy; 2026 Enosi Odi &middot; <a href="mailto:support@enosiodi.com">support@enosiodi.com</a></p>
+    </div>
+  </footer>
+  <script src="assets/links.js"></script>
+  <script src="assets/attribution.js" defer></script>
+<script>
+/* GHL calendar embed from assets/links.js, prefilled from the application (sessionStorage). Uses GHL's own resizer so the frame hugs its content. */
+(function(){
+  var L = window.ENOSI_LINKS || {};
+  function ss(k){ try { return sessionStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  var first = ss('eo_first_name');
+  if (first) document.getElementById('hi-name').textContent = first.replace(/[<>]/g, '') + ', ';
+  if (/^https:\/\//.test(L.strategyCallUrl || '')) document.getElementById('cal-direct').href = L.strategyCallUrl;
+  var src = (L.strategyCallEmbed || '').trim();
+  if (!/^https:\/\//.test(src)) return;
+  var u = new URL(src);
+  [['first_name', 'eo_first_name'], ['last_name', 'eo_last_name'], ['email', 'eo_email'], ['phone', 'eo_phone']].forEach(function(p){ var v = ss(p[1]); if (v) u.searchParams.set(p[0], v); });
+  var f = document.createElement('iframe');
+  f.src = u.toString(); f.title = 'Book your strategy call'; f.setAttribute('scrolling', 'no'); f.id = 'eo-strategy-call';
+  var slot = document.getElementById('cal-slot'); slot.innerHTML = ''; slot.appendChild(f);
+  if (!/^https:\/\//.test(L.strategyCallUrl || '')) document.getElementById('cal-direct').href = src;
+  var s = document.createElement('script'); s.src = 'https://link.msgsndr.com/js/form_embed.js'; s.async = true; document.body.appendChild(s);
+})();
+</script>
+</body>
+</html>
