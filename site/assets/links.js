@@ -30,14 +30,14 @@ window.ENOSI_LINKS = {
   applyWebhook: "https://services.leadconnectorhq.com/hooks/JdX1Y9BtAXNkYO342Hx2/webhook-trigger/5da1b0b4-424d-42a4-bee2-442381f6ac96",
 
   // Where /booked (call_booked) and /not-a-fit (dq_view) send their page events. EMPTY = nothing is sent.
-  // Needs its own HQ inbound webhook (or an "event" branch on the Application workflow) before go-live.
-  funnelEventsWebhook: "",
+  // HQ "Funnel Page Events" inbound webhook (hub/funnel-wiring.json). Updates existing contacts only.
+  funnelEventsWebhook: "https://services.leadconnectorhq.com/hooks/JdX1Y9BtAXNkYO342Hx2/webhook-trigger/a3e71121-ba23-45c1-959b-f8d97e8e6be5",
 
-  // GHL "Strategy Call" calendar widget URL, e.g. https://api.leadconnectorhq.com/widget/booking/<calendarId>.
+  // GHL "Strategy Call" calendar widget URL (the iframe src from hub/funnel-wiring.json strategyCallEmbed; book.html builds the iframe + form_embed.js itself).
   // Set the calendar's redirect to https://enosiodi.com/booked. EMPTY = /book shows a labeled placeholder.
-  strategyCallEmbed: "",
+  strategyCallEmbed: "https://api.leadconnectorhq.com/widget/booking/SfGINn45mmyGhxOQrQF9",
   // Full-page booking link for the "calendar not loading?" fallback. Usually the same calendar's public link.
-  strategyCallUrl: "",
+  strategyCallUrl: "https://api.leadconnectorhq.com/widget/booking/SfGINn45mmyGhxOQrQF9",
 
   // Wistia media IDs (player color is forced to the site accent #dc4519). EMPTY = labeled 16:9 placeholder.
   vslWistiaId: "",
