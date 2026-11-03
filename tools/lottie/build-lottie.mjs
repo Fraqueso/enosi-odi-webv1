@@ -15,8 +15,8 @@ mkdirSync(OUT, { recursive: true });
 // ---------- palette (0..1 rgba) ----------
 const hex = (h, a = 1) => [parseInt(h.slice(1, 3), 16) / 255, parseInt(h.slice(3, 5), 16) / 255, parseInt(h.slice(5, 7), 16) / 255, a].map((n) => +n.toFixed(4));
 const C = {
-  top: hex('#ece8df'), face: hex('#c9c4b9'), side: hex('#7d776d'), deep: hex('#3a3732'),
-  ink: hex('#0b0b0c'), slab: hex('#1c1b19'), acc: hex('#dc4519'), accTop: hex('#f27a4e'), accSide: hex('#8f2a0c'),
+  top: hex('#f4f9ff'), face: hex('#d3e4f5'), side: hex('#7f9cbd'), deep: hex('#264673'),
+  ink: hex('#0b0b0c'), slab: hex('#0a1b36'), acc: hex('#8ccbff'), accTop: hex('#c9e6ff'), accSide: hex('#4f8fc7'),
   white: hex('#ffffff'),
 };
 

@@ -39,7 +39,7 @@ window.ENOSI_LINKS = {
   // Full-page booking link for the "calendar not loading?" fallback. Usually the same calendar's public link.
   strategyCallUrl: "https://api.leadconnectorhq.com/widget/booking/SfGINn45mmyGhxOQrQF9",
 
-  // Wistia media IDs (player color is forced to the site accent #dc4519). EMPTY = labeled 16:9 placeholder.
+  // Wistia media IDs (player color is forced to the deeper baby blue #5aa9e6 so white controls stay readable). EMPTY = labeled 16:9 placeholder.
   vslWistiaId: "",
   bookedWistiaId: "",
   breakout1WistiaId: "",
